@@ -24,15 +24,19 @@ def render_page_navigation(current_page: str) -> None:
         [data-testid="stSidebar"] > div,
         [data-testid="stSidebar"] [data-testid="stSidebarContent"],
         [data-testid="stSidebar"] [data-testid="stSidebarUserContent"] {
-            background-color: #F7D6D0 !important;
+            background-color: #B0BA99 !important;
         }
         [data-testid="stSidebar"] * {
             color: #FFFFFF !important;
         }
         [data-testid="stSidebar"] button[data-testid="stBaseButton-secondary"] {
             color: #4A4A4A !important;
-            background-color: #FFF5F5 !important;
-            border-color: #E2B4BD !important;
+            background-color: #9CB687 !important;
+            border-color: #000000 !important;
+        }
+        [data-testid="stSidebar"] [data-testid="stButton"] button {
+            color: #000000 !important;
+            background-color: #9CB687 !important;
         }
         [data-testid="stSidebar"] input,
         [data-testid="stSidebar"] textarea,
@@ -45,7 +49,7 @@ def render_page_navigation(current_page: str) -> None:
             background-color: #FFF5F5 !important;
         }
         [data-testid="stSidebar"] hr {
-            border-color: #E2B4BD !important;
+            border-color: #B0BA99 !important;
         }
         </style>
         """,
