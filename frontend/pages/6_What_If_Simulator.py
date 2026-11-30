@@ -72,7 +72,13 @@ st.subheader("Live Probability & What-If Scenarios")
 col_gauge, col_scenarios = st.columns([1, 2])
 
 with col_gauge:
-    st.plotly_chart(gauge_chart(prob_base, "Current Risk"), use_container_width=True)
+    gauge = gauge_chart(prob_base, "Current Risk")
+    gauge.update_traces(
+        title_font_color="#000000",
+        number_font_color="#000000",
+        gauge_axis_tickfont_color="#000000",
+    )
+    st.plotly_chart(gauge, use_container_width=True)
     risk = risk_label(prob_base)
     color = risk_color(risk)
     st.markdown(f"""
